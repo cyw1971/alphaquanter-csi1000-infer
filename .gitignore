@@ -1,0 +1,21 @@
+# never commit training shards or merged weights into git
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+hf_model/
+**/optim_*
+**/model_world_size_*
+*.zip
+*.tar
+*.tar.gz
+*.part
+.env
+*.pem
+id_*
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+stage.tar.gz

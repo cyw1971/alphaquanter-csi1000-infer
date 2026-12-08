@@ -1,0 +1,26 @@
+{
+  "n_rows": 1360,
+  "columns": [
+    "prompt",
+    "data_source",
+    "ability",
+    "reward_model",
+    "extra_info",
+    "agent_name"
+  ],
+  "sample_extra_info": {
+    "index": 0,
+    "date": "2025-09-01",
+    "ticker": "SH688616",
+    "split": "test",
+    "expected_tool_calls": 8
+  },
+  "n_system_chars": 1200,
+  "tickers": [
+    "SH600768",
+    "SH688616",
+    "SZ003011",
+    "SZ300169",
+    "SZ300743"
+  ]
+}

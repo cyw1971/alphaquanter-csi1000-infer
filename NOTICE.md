@@ -1,0 +1,3 @@
+- Agent code in `recipe/` is derived from [horizon-llm/AlphaQuanter](https://github.com/horizon-llm/AlphaQuanter).
+- Fine-tuned weights (GitHub Releases) start from [Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct), Apache-2.0.
+- This repository is a mid-train inference snapshot for a thesis experiment, not an official AlphaQuanter release.
